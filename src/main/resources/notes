@@ -1,0 +1,12 @@
+Cfare eshte JSON?
+Javascript Object Notation
+eshte nje format teksti per shkembimin e te dhenave ne menyre te lexueshme
+Struktura eshte celes: vlere
+{
+"emri":"Martin",
+"mosha":28
+}
+(keshtu merren dhe jepet te dhenat ne web si format)
+
+Tool Postman
+Get merr nga serveri, Post dergon ne server

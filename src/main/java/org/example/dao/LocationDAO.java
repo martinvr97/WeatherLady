@@ -30,4 +30,30 @@ public class LocationDAO {
         transaction.commit();
         return location;
     }
+
+    //Metode qe printon lokacionet, si ta permiresoj strukturen e kodit?
+    public void printLocations(){
+        Session session = HibernateUtil.getSession();
+        Transaction transaction = session.beginTransaction();
+
+        String hql = "FROM Location l";
+        Query<Location> query = session.createQuery(hql, Location.class);
+        List<Location> locationList = query.list();
+        transaction.commit();
+
+        for (Location l : locationList) {
+            System.out.println(l.toString());;
+            System.out.println();
+        }
+    }
+    //E njejta gje si metoda me siper, versioni Athina
+    public List<Location> getAllLocations(){
+        Session session = HibernateUtil.getSession();
+        Transaction transaction = session.beginTransaction();
+
+        List<Location> locations = session.createQuery("FROM Location", Location.class).list();
+        transaction.commit();
+
+        return  locations;
+    }
 }

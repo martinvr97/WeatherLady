@@ -19,7 +19,7 @@ public class Location {
     public Location() {
     }
 
-    public Location(UUID id, String city, String region, double latitude, String country, double longitude) {
+    public Location(String city, String region, String country, double latitude, double longitude) {
         this.id = UUID.randomUUID();
         this.city = city;
         this.region = region;

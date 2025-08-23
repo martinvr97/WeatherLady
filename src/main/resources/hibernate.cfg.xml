@@ -21,8 +21,8 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- mapimi i klasave -->
-        <mapping class="entity.Location"/>
-        <mapping class="entity.WeatherData"/>
+        <mapping class="org.example.entity.Location"/>
+        <mapping class="org.example.entity.WeatherData"/>
 
 
     </session-factory>
